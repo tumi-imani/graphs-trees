@@ -1,1 +1,1 @@
-# Graphs-Trees_Homework
+# Graphs and Trees assignment
